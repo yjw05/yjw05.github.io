@@ -13,7 +13,7 @@
 
   Promise.all([
     fetch('/profile.json?v=20260929').then(checkResponse),
-    fetch('/papers.json?v=20261126').then(checkResponse)
+    fetch('/papers.json?v=20261129').then(checkResponse)
   ])
     .then(function (results) {
       renderProfile(results[0]);

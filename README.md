@@ -14,10 +14,10 @@ Edit [`profile.json`](profile.json):
 
 ## Upload and list a preprint
 
-1. Upload the PDF to the repository root.
-2. Edit [`papers.json`](papers.json).
-3. Add the paper to the `preprints` array.
-4. Commit the changes and wait for GitHub Pages to update.
+1. Place the PDF beside the article HTML page under `papers/` or `notes/`.
+2. Include the title, manuscript authors as credited, public abstract, and PDF link on the page. Set an absolute canonical URL and a citation PDF URL pointing to the PDF in the same directory.
+3. Add the article page to the homepage and to [`sitemap.xml`](sitemap.xml). For a preprint, update [`papers.json`](papers.json) and the HTML list in [`index.html`](index.html). For an updated page, set its sitemap `lastmod` to the date of the substantive update.
+4. Commit the changes and check the public HTML and PDF after GitHub Pages deploys.
 
 Example paper entry:
 
@@ -28,7 +28,7 @@ Example paper entry:
   "year": "2026",
   "venue": "Preprint",
   "pages": "11 pages",
-  "pdf": "/my-paper-2026.pdf",
+  "pdf": "/papers/my-paper-2026.pdf",
   "url": "https://arxiv.org/abs/xxxx.xxxxx",
   "note": "",
   "abstract": "Paper abstract"
@@ -38,3 +38,9 @@ Example paper entry:
 `venue`, `pages`, `pdf`, `url`, `note`, and `abstract` are optional. Use only letters, numbers, and hyphens in PDF filenames.
 
 The website's [`manage.html`](manage.html) page links directly to the GitHub editors and upload page.
+
+## Search engine submissions
+
+- [Google Search Console](https://search.google.com/search-console): select the verified URL-prefix property `https://yjw05.github.io/`, submit `sitemap.xml` in Sitemaps, and use URL Inspection for specific priority pages.
+- [Bing Webmaster Tools](https://www.bing.com/webmasters/): add the site or import the verified Search Console property, then submit `https://yjw05.github.io/sitemap.xml` under Sitemaps.
+- [IndexNow](https://www.indexnow.org/documentation): after deploying, send the canonical URLs of added or updated pages to an IndexNow endpoint. The public verification file is at the site root.

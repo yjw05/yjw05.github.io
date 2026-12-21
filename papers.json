@@ -26,17 +26,6 @@
       "abstract": "For every prime \\(p\\), we construct a smooth projective Kummer K3 surface over \\(C_p\\) admitting a Zariski-dense analytic map from the entire analytic line. The construction gives counterexamples to Garcia-Fritz and Pasten's conjecture [GFP25, Conjecture 1.8], since these surfaces have Kodaira dimension zero."
     },
     {
-      "title": "Steinness of Local Shimura Varieties of Abelian Type",
-      "authors": "Rein Janssen Groesbeek and Jiawei Yang",
-      "year": "2026",
-      "venue": "Preprint",
-      "pages": "63 pages",
-      "page": "/papers/steinness-basic-local-shimura-tower.html",
-      "pdf": "/papers/steinness-basic-local-shimura-tower.pdf",
-      "note": "",
-      "abstract": "For a local Shimura datum of abelian type over \\(\\mathbf Q_p\\), we prove Steinness of every finite level, for every prime and every Newton class. For the general linear group, a determinant estimate and sections of symmetric powers of a Hodge bundle give finite maps to affine analytic space. We treat the remaining Newton polygons by studying framed extensions of an étale \\(p\\)-divisible group by a connected one. At geometric infinite level, every Stein exhaustion at finite level pulls back to an affinoid perfectoid Weierstrass exhaustion. We give bounds for prime-to-\\(p\\) and rational pro-étale cohomology. A supercuspidal parameter for \\(G\\) gives middle degree concentration. Under Hodge–Newton reduction for quasi-split \\(G\\), a supercuspidal parameter for the Newton Levi gives concentration in a shifted degree."
-    },
-    {
       "title": "The Arthur-Packet Support Equality for Real Reductive Groups",
       "authors": "Jiawei Yang",
       "year": "2026",

@@ -53,4 +53,3 @@ The website's [`manage.html`](manage.html) page links directly to the GitHub edi
 - [The Arthur-Packet Support Equality for Real Reductive Groups](https://github.com/yjw05/the-arthur-packet-support-equality-for-real-reductive-groups) — Jiawei Yang
 - [Dense Non-Archimedean Entire Curves on Kummer Surfaces](https://github.com/yjw05/dense-non-archimedean-entire-curves-on-kummer-surfaces) — Jiawei Yang
 - [Projective Decomposition and Intersection Cohomology of Rigid Spaces](https://github.com/yjw05/projective-decomposition-and-intersection-cohomology-of-rigid-spaces) — Jiawei Yang
-- [Steinness of Local Shimura Varieties of Abelian Type](https://github.com/yjw05/steinness-of-local-shimura-varieties-of-abelian-type) — Rein Janssen Groesbeek, Jiawei Yang

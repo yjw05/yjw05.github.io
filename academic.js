@@ -13,7 +13,7 @@
 
   Promise.all([
     fetch('/profile.json?v=20260929').then(checkResponse),
-    fetch('/papers.json?v=steinness-abelian-type').then(checkResponse)
+    fetch('/papers.json?v=20261221-withdraw-shimura').then(checkResponse)
   ])
     .then(function (results) {
       renderProfile(results[0]);
